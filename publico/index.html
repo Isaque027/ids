@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+</head>
+<body>
+<h1>Login</h1>
+
+<form id="formLogin">
+<p>
+<label for="usuario">Usuário</label><br>
+<input type="text" id="usuario" autocomplete="username" required>
+</p>
+
+<p>
+<label for="senha">Senha</label><br>
+<input type="password" id="senha" autocomplete="current-password" required>
+</p>
+
+<button type="submit">Entrar</button>
+</form>
+
+<p id="mensagem" role="status"></p>
+
+<script>
+const usuarioCorreto = "aluno";
+const senhaCorreta = "aula123";
+
+const formulario = document.getElementById("formLogin");
+const mensagem = document.getElementById("mensagem");
+
+formulario.addEventListener("submit", function (evento) {
+evento.preventDefault();
+
+const usuario = document.getElementById("usuario").value.trim();
+const senha = document.getElementById("senha").value;
+
+if (usuario === usuarioCorreto && senha === senhaCorreta) {
+mensagem.textContent = "Login realizado com sucesso!";
+} else {
+mensagem.textContent = "Usuário ou senha incorretos.";
+}
+});
+</script>
+</body>
+</html>

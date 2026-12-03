@@ -1,0 +1,16 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Arquivos de ambiente
+.env
+
+# Arquivos gerados
+captura.pcap
+
+# Configurações do editor
+.vscode/
